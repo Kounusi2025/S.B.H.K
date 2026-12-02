@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="基礎から安全な模擬サイトでの実践まで、100問で学ぶサイバーセキュリティ練習場。">
+  <title>FLAG QUEST — セキュリティ練習場</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-icon">F</span><span>FLAG<span class="accent">QUEST</span><small>CYBERSECURITY PRACTICE</small></span></a><div class="top-right"><span class="safe"><i></i>安全な学習環境</span><a class="github" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></div></header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> YOUR FIRST CTF STARTS HERE</div><h1>見つけよう。<br><span class="gradient">学ぼう。解こう。</span></h1><p>サイバーセキュリティの基礎から、模擬サイトでの実践まで。<br>100問のクエストで、旗（FLAG）を見つけよう。</p><button class="primary" id="startBtn">クエストを始める <b>↓</b></button></div><div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="core"><div class="shield">⌑</div><span>FLAG<br>DETECTED</span></div><span class="float-tag tag-one">&lt;/&gt; 1010</span><span class="float-tag tag-two">🔐 SECURE</span><span class="float-tag tag-three">{ flag }</span><div class="scanline"></div></div></section>
+    <section class="stats"><div><strong id="solvedCount">0</strong><span> / 100 問クリア</span><div class="progress"><i id="progressBar"></i></div></div><div class="stat-divider"></div><div><strong id="percent">0%</strong><span> 完了</span></div><div class="stat-divider"></div><div><strong id="streak">0</strong><span> 🔥 連続正解</span></div><button id="resetBtn" class="reset">進捗をリセット</button></section>
+    <section class="section-head" id="quests"><div><div class="eyebrow">THE LEARNING PATH</div><h2>3つのステージ、100の挑戦。</h2><p>自分のペースで進めよう。いつでも復習できます。</p></div><div class="filter-wrap"><label class="sr-only" for="search">問題を検索</label><input id="search" type="search" placeholder="🔎  問題を検索…"><select id="filter"><option value="all">すべての難易度</option><option value="入門">入門</option><option value="初級">初級</option><option value="中級">中級</option></select></div></section>
+    <div class="stages" id="stageList"></div>
+    <section class="practice" id="practice"><div><div class="eyebrow">SAFE PRACTICE LAB</div><h2>実践ステージは、全部模擬サイト。</h2><p>実在のサービスやシステムには接続しません。画面に表示された情報を手がかりに、FLAGを探してください。</p></div><div class="lab-symbol">&lt; <span>LAB</span> &gt;</div></section>
+    <footer><div class="brand mini"><span class="brand-icon">F</span><span>FLAG<span class="accent">QUEST</span></span></div><span>学ぶことが、守る力になる。 <span class="dim">| Educational use only</span></span><a href="https://github.com/" target="_blank" rel="noreferrer">GitHubで公開する ↗</a></footer>
+  </main>
+  <dialog id="challengeDialog"><div class="dialog-top"><span id="dialogStage" class="pill"></span><button class="close" id="closeDialog" aria-label="閉じる">×</button></div><div class="dialog-body"><div class="challenge-number" id="challengeNumber"></div><h2 id="challengeTitle"></h2><p id="challengeDesc" class="challenge-desc"></p><div id="labBox" class="lab-box" hidden></div><div id="hintBox" class="hint-box" hidden></div><div id="feedback" class="feedback" aria-live="polite"></div><form id="answerForm"><label for="flagInput">FLAGを入力</label><div class="answer-row"><input id="flagInput" autocomplete="off" placeholder="FLAG{...}" spellcheck="false" required><button class="primary" type="submit">提出する <b>→</b></button></div></form><div class="dialog-actions"><button id="hintBtn" class="text-btn">💡 ヒントを見る (0/3)</button><span id="hintCost"></span><button id="nextBtn" class="text-btn next-btn" hidden>次の問題 →</button></div><div class="explanation" id="explanation" hidden><strong>解説</strong><p></p></div></div></dialog>
+  <script src="questions.js"></script><script src="app.js"></script>
+</body></html>
